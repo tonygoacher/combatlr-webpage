@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d0c">
+  <meta name="description" content="Privacy policy for the CombatLR Mobile Android application.">
+  <title>Privacy Policy — CombatLR</title>
+  <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .privacy-page { padding: 5rem 0 6rem; }
+    .privacy-content { max-width: 800px; margin: 0 auto; }
+    .privacy-content h1 { margin: 0 0 1rem; }
+    .privacy-content h2 { margin: 2.5rem 0 .75rem; }
+    .privacy-content p, .privacy-content li { line-height: 1.75; }
+    .privacy-content ul { padding-left: 1.4rem; }
+    .privacy-updated { color: #9aa7a0; margin-bottom: 2.5rem; }
+    .privacy-back { display: inline-block; margin-bottom: 2rem; }
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="../index.html" aria-label="CombatLR home">
+      <img class="brand-logo" src="../assets/images/combatlr-logo.png" alt="CombatLR — Combat Laser Royale">
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a class="nav-cta" href="https://github.com/tonygoacher/CombatLR" target="_blank" rel="noopener">Explore on GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="privacy-page">
+  <div class="container privacy-content">
+    <a class="text-link privacy-back" href="../index.html">← Back to CombatLR</a>
+    <p class="eyebrow">COMBATLR MOBILE / LEGAL</p>
+    <h1>Privacy <span>Policy.</span></h1>
+    <p class="privacy-updated">Last updated: 29 November 2026</p>
+
+    <p>CombatLR Mobile is an Android application developed by Tony Goacher for use with the CombatLR GPS-based laser tag system. The app is designed to work with nearby CombatLR hardware over a local Wi-Fi network. It does not require a cloud account or a central CombatLR server.</p>
+
+    <h2>1. Information the app accesses</h2>
+    <p><strong>Location:</strong> CombatLR Mobile uses your device's approximate and precise location to determine and display your position on the game map and support location-based gameplay. Location is processed by the app for these purposes; the app does not send your location to the developer or to a remote tracking service.</p>
+    <p><strong>Network:</strong> The app uses network access to discover and communicate with CombatLR devices on your local Wi-Fi network. It also uses the network-state permission to check connectivity.</p>
+
+    <h2>2. Local communication and game plan transfers</h2>
+    <p>CombatLR Mobile communicates with CombatLR ESP32 player units on the local Wi-Fi network. This includes uploading game plan files using FTP to the FTP server running on the ESP32 device itself.</p>
+    <p>These transfers are local device-to-device communications. Game plans are not uploaded to an internet-hosted FTP server, a CombatLR cloud service or a server operated by the developer.</p>
+
+    <h2>3. Collection, sharing and tracking</h2>
+    <p>CombatLR Mobile does not send personal information, GPS location or gameplay data to the developer or to third-party analytics, advertising or tracking services. The app does not include advertising, user tracking, or a CombatLR account system.</p>
+    <p>Information used during gameplay remains on your Android device or is transferred locally to your CombatLR hardware. The developer does not sell or share information collected by the app with third parties.</p>
+
+    <h2>4. Storage and retention</h2>
+    <p>Game plans and app data may be stored locally on your Android device. You can remove app data or uninstall the app using Android settings. Game plan files transferred to a player unit are stored on that ESP32 device and are subject to the control of the device owner.</p>
+
+    <h2>5. Permissions</h2>
+    <ul>
+      <li><strong>Approximate and precise location:</strong> used to obtain GPS position for map display and gameplay.</li>
+      <li><strong>Internet/network access:</strong> used for communication with CombatLR hardware on the local network and local game plan transfers.</li>
+      <li><strong>Network state:</strong> used to check network connectivity.</li>
+    </ul>
+
+    <h2>6. Children's privacy</h2>
+    <p>CombatLR Mobile does not knowingly collect personal information from children. The app does not provide a user account or a mechanism for submitting personal information to the developer.</p>
+
+    <h2>7. Changes to this policy</h2>
+    <p>This policy may be updated as CombatLR develops. Any changes will be published on this page, with the updated date shown above.</p>
+
+    <h2>8. Contact</h2>
+    <p>If you have questions about this policy or CombatLR Mobile, contact:</p>
+    <p><strong>CombatLR</strong><br>
+      Email: <a href="mailto:combat.laser.royale@gmail.com">combat.laser.royale@gmail.com</a><br>
+      Website: <a href="https://combatlr.org/">https://combatlr.org/</a>
+    </p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="container footer-main">
+    <a class="brand" href="../index.html" aria-label="CombatLR home"><img class="brand-logo" src="../assets/images/combatlr-logo.png" alt="CombatLR — Combat Laser Royale"></a>
+    <p>Battle Royale. Not just laser tag.<br>An open-source project for the real world.</p>
+    <a class="footer-link" href="https://github.com/tonygoacher/CombatLR" target="_blank" rel="noopener">GitHub project ↗</a>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year"></span> CombatLR</span>
+    <span><a href="../index.html">Home</a> · Privacy Policy</span>
+  </div>
+</footer>
+<script src="../js/main.js" defer></script>
+</body>
+</html>
