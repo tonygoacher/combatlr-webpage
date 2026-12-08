@@ -8,13 +8,20 @@
 <body class="guide-page">
 <header class="site-header"><div class="container nav-wrap"><a class="brand" href="../index.html"><img class="brand-logo" src="../assets/images/combatlr-logo.png" alt="CombatLR"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span><span></span></button><nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="../index.html#game">The game</a><a href="../index.html#getting-started">Getting started</a><a href="../index.html#resources">Resources</a><a class="nav-cta" href="https://github.com/tonygoacher/CombatLR" target="_blank" rel="noopener">GitHub ↗</a></nav></div></header>
 <main id="main" class="guide-main"><div class="container guide-container">
-<a class="guide-back" href="../index.html#getting-started">← Getting started</a><p class="eyebrow">GETTING STARTED / 02</p><h1>Create <span>gameplans.</span></h1>
-<p class="guide-intro">A game plan defines the match: where and when the safe zones move, and what resources can be found around the battlefield.</p>
-<div class="guide-callout"><strong>You'll need</strong><p>An Android device, a MapBuilder site package and CombatLR Mobile. The app currently supports Android only. A tablet is recommended because the map editor and game-plan controls are easier to use on a larger screen.</p></div>
-<section class="guide-section"><h2>1. Prepare the CombatLR folders</h2><p>Connect your Android device to a Windows PC using a USB cable. Unlock the device and, if prompted, choose <strong>File transfer</strong> as the USB connection mode. Windows should then show the device in <strong>File Explorer</strong> under <strong>This PC</strong>.</p><p>In File Explorer, open the device's internal storage and then its <strong>Documents</strong> folder. Create a folder named <code>CombatLR</code>
-     directly inside Documents if it does not already exist.</p>
-     <p>Inside <code>CombatLR</code>, create a separate folder for your game plan and give it a sensible name, e.g. <code>AlexandraPark</code>.
-     Create a different named folder for each game plan you want to keep.</p><pre class="guide-code">Documents/
+<a class="guide-back" href="../index.html#getting-started">← Getting started</a><p class="eyebrow">GETTING STARTED / GAMEPLANS</p><h1>Create <span>gameplans.</span></h1>
+<p class="guide-intro">A game plan defines the match: where and when the safe zones move, and what resources (pickups) can be found around the battlefield.</p>
+<div class="guide-callout"><strong>You'll need</strong><p>An Android device, a MapBuilder site package and CombatLR Mobile. The app currently supports Android only. 
+    A tablet is recommended because the map editor and game-plan controls are easier to use on a larger screen.</p></div>
+<section class="guide-section"><h2>1. Prepare the CombatLR folders</h2>
+    <p>When you first run the CombatLR.mobile app, it will ask you to choose a folder for game plans to be saved in. File permissions may be requested. Choose the <code>Documents</code> folder.
+        The app will create a <code>CombatLR</code> folder if it does not already exist, and the app will create an <code>Example</code> project within that folder containing a basic game package.</p>
+    <p>Connect your Android device to a Windows PC using a USB cable. Unlock the device and, if prompted, choose <strong>File transfer</strong> 
+        as the USB connection mode. Windows should then show the device in <strong>File Explorer</strong> under <code>This PC</code>.</p>
+        <p>In <strong>File Explorer</strong>, open the device's internal storage and then its <code>Documents</code> folder.</p>
+     <p>Inside the <code>CombatLR</code> folder create a separate folder for your game plan and give it a sensible name, e.g. <code>AlexandraPark</code>.
+     Create a different named folder for each game plan you want to keep.</p>
+     <p>The CombatLR app should be restarted if a new folder is added so it can be detected.</p>
+     <pre class="guide-code">Documents/
 └── CombatLR/
     └── AlexandraPark/</pre><p>Copy the MapBuilder site package files, map.bmp and map.json, into the <code>AlexandraPark</code> folder using Windows File Explorer. 
         The mobile app presents a folder list to select the plan you wish to use.</p></section>
@@ -22,18 +29,18 @@
     <figure class="guide-image">
     <img src="../assets/images/gettingstarted/mainmenu.webp"
          alt="The main menu">
-    <figcaption>Tap the game plan box to start.</figcaption>
+
 </figure>
+    <figcaption>Tap the game <strong>plan box</strong> to use.</figcaption>
 <figure class="guide-image">
     <img src="../assets/images/gettingstarted/selectfolder.webp"
-         alt="Tap the gameplan folder to use.">
-    <figcaption>Tap the game plan folder to use.</figcaption>
+         alt="Tap the game package to use.">
+
 </figure>
-     Choose the site map package for the battlefield. Keep each game project's files together so its map and game plan stay associated.</p>
-     <p>If a folder does not show in the list, check it contains map.bmp and map.json files.</p>
+     Choose the game package you wish to use. Keep each game package's files together.</p>
+     <p>If a folder does not show in the list, check it contains map.bmp and map.json files. If it does, restart the app.</p>
      <p>To rename a folder, select it then press <span class="ui-button">RENAME PROJECT</span>. Enter a new name. The game plan will be reloaded from the new folder.</p>
-     <p>Select <span class="ui-button">REFRESH PROJECTS</span> to refresh the list of available project folders.</p>
-     <p>With a project loaded, select <span class="ui-button">CONTINUE</span> to edit the plan.</p>
+     <p>With a game package loaded, select <span class="ui-button">CONTINUE</span> to edit the plan.</p>
      <p>Before adding game objects, check that the map is the correct location and that its scale and orientation look sensible.</p></section>
 
 <section class="guide-section"><h2>3. Plan control page</h2>
@@ -51,7 +58,7 @@
 <section class="guide-section"><h2>4. The Game Plan screen</h2>
     
     <figure class="guide-image">
-        <img src="../assets/images/mapbuilder/mapbuilder.jpg"
+        <img src="../assets/images/gettingstarted/planeditscreen.jpg"
             alt="The mapbuilder screen.">
 
     </figure>
@@ -68,6 +75,10 @@
         <span class="ui-button">Save</span>
         <span>Save the currently loaded game plan to the device.</span>
     </li>
+        <li>
+        <span class="ui-button">Settings</span>
+        <span>Enters the game plan settings screen.</span>
+    </li>
     <li>
         <span class="ui-button">Pickup Allocation</span>
         <span>Enters the pickup allocation screen.</span>
@@ -77,6 +88,52 @@
         <span>Sets the home location for the current game plan.</span>
     </li>
 </ul>
+
+
+
+</section>    
+
+<section class="guide-section"><h4>Set the home position</h4>
+    
+
+    <p>All coordinates in the game plan are stored as metres from the home position. The home position is shown as the red house icon.</p>
+    <p>On a new game plan, the home position will be automatically placed in the centre of the map. The home position is a great 
+        location to marshal players at the start and end of the game, so choose a good position. Do this before placing any zones or pickups!</p>
+    
+    <p>To change the home position, select <span class="ui-button">Set Home</span> then tap the position on the map.</p>
+
+</section>
+
+<section class="guide-section"><h4>Game Plan Settings</h4>
+    
+    <figure class="guide-image">
+        <img src="../assets/images/gettingstarted/gameplansettings.webp"
+            alt="Set the home position">
+
+    </figure>
+
+    <p>The game plan settings screen allows several plan values to be set.</p>
+    <ul >
+    <li>
+        <span class="ui-pane-text">Start Delay</span><span >The dispersal time. When a game is started, the players have this many seconds to find a starting position.</span>
+    </li>
+    <li>
+        <span class="ui-pane-text">Pickup Radius</span>
+        <span>The radius of a pickup location the player must approach before claiming.</span>
+    </li>
+    <li>
+        <span class="ui-pane-text">Pickup Visibilty</span>
+        <ul>
+            <li>Within Distance. Any pickup within this distance from the player will be shown on the player map.</li>
+            <li>Show All. All players are shown all pickups.</li>
+            <li>Automatic. Pickups are randomly allocated to individual players using the rules defined on the <span class="ui-button">Pickup Allocation page.</span></li>
+        </ul>
+    </li>
+  
+</ul>
+
+
+</section>
 
 <h3>Game Object Pane</h3>
 <ul class="guide-file-list">
@@ -100,44 +157,12 @@
         <span class="ui-button">Timeline</span>
         <span>Enter the timeline screen.</span>
     </li>
+    
 </ul>
 
-</section>    
 
-<section class="guide-section"><h2>5. Set the home position</h2>
-    
-    <figure class="guide-image">
-        <img src="../assets/images/gettingstarted/plan-edit-screen.jpg"
-            alt="Set the home position">
+<section class="guide-section"><h2>5. Create the zones</h2>
 
-    </figure>
-
-    <p>All coordinates in the game plan are stored as meters from the home position. The home position is shown as the red house icon.</p>
-    <p>On a new game plan, the home position will be automatically placed in the centre of the map. The home position is a great 
-        location to marshal players at the start and end of the game, so choose a good position. Do this before placing any zones or pickups!</p>
-    
-    <p>To change the home position, select <span class="ui-button">Set Home</span> then tap the position on the map.</p>
-
-</section>
-
-<section class="guide-section"><h2>6. Set the start delay</h2>
-    
-    <p>The start delay is the player dispersal time. When the game is started, the players have this time to position themselves on the site.  The placement of Zone 1 and its icons are displayed
-        on the player map. No pickups are processed. No shots can be fired.
-    </p>
-    
-    <p>To set the game start delay, tap the <strong>Game Start Delay</strong> value, and enter a new one.</p>
-
-</section>
-
-
-<section class="guide-section"><h2>7. Create the zones</h2>
-    
-    <figure class="guide-image">
-        <img src="../assets/images/gettingstarted/plan-edit-screen.jpg"
-            alt="The Game Plan editor screen.">
-
-    </figure>
 
     <p>
         The editor mode is zones or pickups. The <span class="ui-pane-text">GAME OBJECT</span> pane displays <span class="ui-pane-text">Pickups</span> 
@@ -156,7 +181,7 @@
 
 
     <figure class="guide-image">
-        <img src="../assets/images/gettingstarted/empty-zone.jpg"
+        <img src="../assets/images/gettingstarted/planeditscreen.jpg"
             alt="Current zone is displayed in green.">
 
     </figure>
@@ -172,17 +197,17 @@
 
 
 
-    <section class="guide-section"><h2>8. Place pickups</h2>
+    <section class="guide-section"><h2>6. Place pickups</h2>
         <p>Make sure a zone is selected and tap on the <span class="ui-pane-text">Zone</span> text if it doesn't say <span class="ui-pane-text">Pickups</span></p>
 
         <figure class="guide-image">
-            <img src="../assets/images/gettingstarted/pickup-page.jpg"
+            <img src="../assets/images/gettingstarted/pickup-edit-screen.jpg"
                 alt="Pickup Screen.">
                 <figcaption>The pickup placement screen.</figcaption>
         </figure>
 
-        <p>Each zone holds its own pickups. A zone's pickup only become visible to the player when that zone is activated. Pickups on a transitioning zone are displayed during the transition.</p>
-        <p>Add, move, edit and delete pickups using the same controls as zones. The current pickup is highlighted in green</p>
+        <p>Each zone holds its own pickups. A zone's pickups only become visible to the player when that zone is activated. Pickups contained within a zone that is transitioning remain visible until the transition has completed.</p>
+        <p>Add, move, edit and delete pickups using the same controls as zones. The current pickup is highlighted in green.</p>
 
         <p>CombatLR supports these pickup categories:</p>
             <ul class="guide-file-list">
@@ -207,15 +232,17 @@
                     <span>The player unit allocates a random subset of these pickups at the start of a game. See <a class="guide-link" href="#pickup-configuration">Pickup Configuration</a></span>
                 </li>
             </ul>
+            <p>A pickup with a non-zero spawn time displays a small clock icon in the top left corner.</p>
         <p>Think about how players will move through the site. Spread useful pickups around the play area and avoid placing them somewhere that cannot be reached safely.</p>
 
-        <p>Random allocation works really well. The ESP32 software ensures pickups are spaced evenly around the map and distributed between health, ammo and weapons. See <a class="guide-link" href="#pickup-configuration">Pickup Configuration</a></p>    
+        <p>Random allocation works really well. The ESP32 software ensures pickups are spaced evenly around the map and distributed between health, ammo and weapons.
+         See <a class="guide-link" href="#pickup-configuration">Pickup Configuration.</a></p>    
 
  
     </section>
 
     <section class="guide-section" id="pickup-configuration">
-        <h2>9. Pickup Configuration</h2>
+        <h2>7. Pickup Configuration</h2>
         <p>In Pickups mode, select Edit to change the current pickup configuration.</p>
         <figure class="guide-image">
             <img src="../assets/images/gettingstarted/pickup-config.webp"
@@ -245,10 +272,10 @@
     </section>   
     
     <section class="guide-section" id="zone-timelines">
-        <h2 id=zone-timelines>10. Zone Timelines</h2>
+        <h2 id=zone-timelines>8. Zone Timelines</h2>
         <p>The zone timeline is the most important part of a gameplan. It defines when zones appear, when they start to move and how long they last.</p>
         <p>In the <span class="ui-pane-text">GAME OBJECT</span> pane, select <span class="ui-button">Timeline</span> in <span class="ui-pane-text">Zone</span> mode to view the timeline. It is displayed as a Gantt-chart-style diagram, with zones displayed in blue and transitions in yellow.</p>     
-        <p>Time proceeds from left to right. Use the <span class="ui-button">+/-</span> buttons to zoom in/out. Side swipe to pan across the timeline.</p>
+        <p>Time proceeds from left to right. Use the <span class="ui-button">+/-</span> buttons to zoom in/out. Swipe sideways to pan across the timeline.</p>
 
         <p>A well-formed timeline should look like this:</p>
 
@@ -348,10 +375,10 @@
             <figcaption>Transition time as 2 mins</figcaption>
         </figure>
 
-        <p>Note that Z2 will not appear until 6 minutes, so if we need to extend the time it is active, we need to extend it's lifespan.</p>
+        <p>Note that Z2 will not appear until 6 minutes, so if we need to extend the time it is active, we need to extend its lifespan.</p>
         <p>Experiment with this screen until you're confident with it. As you change start times and lifespans, the software will attempt to change these values in 'downstream' zones to prevent gaps, so the zones may move around on the timeline as you experiment.</p>
 
-        <div class="guide-callout guide-warning"><strong>Before you save the game plan check the timeline has no gaps!!.</strong></div>
+        <div class="guide-callout guide-warning"><strong>Before you save the game plan check the timeline has no gaps.</strong></div>
 
     </section>
 <div class="guide-callout guide-warning"><strong>Before you transfer</strong><p>Check the selected map, player IDs, team assignments, zone timeline, pickup locations and game settings. A plan mismatch on a player unit should be resolved before starting the match.</p></div>

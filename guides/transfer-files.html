@@ -8,7 +8,7 @@
 <body class="guide-page">
 <header class="site-header"><div class="container nav-wrap"><a class="brand" href="../index.html"><img class="brand-logo" src="../assets/images/combatlr-logo.png" alt="CombatLR"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span><span></span></button><nav id="site-nav" class="site-nav" aria-label="Main navigation"><a href="../index.html#game">The game</a><a href="../index.html#getting-started">Getting started</a><a href="../index.html#resources">Resources</a><a class="nav-cta" href="https://github.com/tonygoacher/CombatLR" target="_blank" rel="noopener">GitHub ↗</a></nav></div></header>
 <main id="main" class="guide-main"><div class="container guide-container">
-<a class="guide-back" href="../index.html#getting-started">← Getting started</a><p class="eyebrow">GETTING STARTED / 04</p>
+<a class="guide-back" href="../index.html#getting-started">← Getting started</a><p class="eyebrow">GETTING STARTED / TRANSFER FILES</p>
 <h1>Transfer <span>files.</span></h1>
 <p class="guide-intro">Once the map and game plan are ready, the required project files need to be copied to the ESP32 player units. CombatLR Mobile
      discovers units and handles the setup and transfer workflow.</p>
@@ -19,7 +19,7 @@
            A completed CombatLR game plan package.
         </li>
         <li>
-            A Wi-Fi network running DHCP.
+            A Wi-Fi network running DHCP. This is not required during the game.
         </li>
         <li>
             Game units configured with the SSID and password of the network.
@@ -50,7 +50,8 @@
     </figure>
  
     <p>Press <span class="ui-button">SET CREDENTIALS</span> to change the FTP credentials the game unit requires for FTP transfer. See <a class="guide-link" href="esp32-network-credentials.html">ESP32 Network Credentials</a> for initial FTP setup.</p>
-    <p>Select the blue checkbox for each player unit to be updated. Press <span class="ui-button">UPDATE SELECTED DEVICES</span> to start the transfer.</p>
+    <p>Devices that do not match the current game package will be highlighted in red and automatically selected for update.</p>
+    <p>Press <span class="ui-button">UPDATE SELECTED DEVICES</span> to start the transfer.</p>
 </section>
 
 
@@ -61,7 +62,9 @@
     <p>When all transfers are complete, return to the Game Control screen and check the correct game plan is in place on each unit.</p>
 </section>
 
-<div class="guide-callout guide-warning"><strong>Setup networking is not game infrastructure</strong><p>The local network is used to discover, configure and transfer files to the units before play. The match itself does not require continuous communication between player units or a venue-installed network, base station or central server. GPS coverage is still required for location-based gameplay.</p></div>
+<div class="guide-callout guide-warning"><strong>Setup networking is not game infrastructure</strong><p>The local network is used to discover, configure and 
+    transfer files to the units before play. The match itself does not require continuous communication between player units or a 
+    venue-installed network, base station or central server. GPS coverage is still required for location-based gameplay.</p></div>
 <div class="guide-next"><span class="eyebrow">NEXT STEP</span><h2>Manage the game</h2><p>Verify the players, start the match and keep an eye on game progress.</p><a class="button button-primary" href="manage-games.html">Manage games <span>→</span></a></div>
 </div></main>
 <footer class="site-footer"><div class="container footer-main"><a class="brand" href="../index.html"><img class="brand-logo" src="../assets/images/combatlr-logo.png" alt="CombatLR"></a><p>Battle Royale. Not just laser tag.<br>An open-source project for the real world.</p><a class="footer-link" href="../index.html#getting-started">All getting started guides ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> CombatLR</span><span>NO ARENA. NO FIXED INFRASTRUCTURE. <b>■</b></span></div></footer>
