@@ -18,7 +18,7 @@
     <p>Connect your Android device to a Windows PC using a USB cable. Unlock the device and, if prompted, choose <strong>File transfer</strong> 
         as the USB connection mode. Windows should then show the device in <strong>File Explorer</strong> under <code>This PC</code>.</p>
         <p>In <strong>File Explorer</strong>, open the device's internal storage and then its <code>Documents</code> folder.</p>
-     <p>Inside <code>CombatLR</code> folder create a separate folder for your game plan and give it a sensible name, e.g. <code>AlexandraPark</code>.
+     <p>Inside the <code>CombatLR</code> folder create a separate folder for your game plan and give it a sensible name, e.g. <code>AlexandraPark</code>.
      Create a different named folder for each game plan you want to keep.</p>
      <p>The CombatLR app should be restarted if a new folder is added so it can be detected.</p>
      <pre class="guide-code">Documents/
@@ -37,7 +37,7 @@
          alt="Tap the game package to use.">
 
 </figure>
-     Choose the game package for the you wish to use. Keep each game package's files together.</p>
+     Choose the game package you wish to use. Keep each game package's files together.</p>
      <p>If a folder does not show in the list, check it contains map.bmp and map.json files. If it does, restart the app.</p>
      <p>To rename a folder, select it then press <span class="ui-button">RENAME PROJECT</span>. Enter a new name. The game plan will be reloaded from the new folder.</p>
      <p>With a game package loaded, select <span class="ui-button">CONTINUE</span> to edit the plan.</p>
@@ -96,7 +96,7 @@
 <section class="guide-section"><h4>Set the home position</h4>
     
 
-    <p>All coordinates in the game plan are stored as meters from the home position. The home position is shown as the red house icon.</p>
+    <p>All coordinates in the game plan are stored as metres from the home position. The home position is shown as the red house icon.</p>
     <p>On a new game plan, the home position will be automatically placed in the centre of the map. The home position is a great 
         location to marshal players at the start and end of the game, so choose a good position. Do this before placing any zones or pickups!</p>
     
@@ -122,7 +122,7 @@
         <span>The radius of a pickup location the player must approach before claiming.</span>
     </li>
     <li>
-        <span class="ui-pane-text"">Pickup Visibilty</span>
+        <span class="ui-pane-text">Pickup Visibilty</span>
         <ul>
             <li>Within Distance. Any pickup within this distance from the player will be shown on the player map.</li>
             <li>Show All. All players are shown all pickups.</li>
@@ -206,8 +206,8 @@
                 <figcaption>The pickup placement screen.</figcaption>
         </figure>
 
-        <p>Each zone holds its own pickups. A zone's pickup only become visible to the player when that zone is activated. Pickups contained within a zone that is transitioning remain visible until the transition has completed.</p>
-        <p>Add, move, edit and delete pickups using the same controls as zones. The current pickup is highlighted in green</p>
+        <p>Each zone holds its own pickups. A zone's pickups only become visible to the player when that zone is activated. Pickups contained within a zone that is transitioning remain visible until the transition has completed.</p>
+        <p>Add, move, edit and delete pickups using the same controls as zones. The current pickup is highlighted in green.</p>
 
         <p>CombatLR supports these pickup categories:</p>
             <ul class="guide-file-list">
@@ -235,7 +235,8 @@
             <p>A pickup with a non-zero spawn time displays a small clock icon in the top left corner.</p>
         <p>Think about how players will move through the site. Spread useful pickups around the play area and avoid placing them somewhere that cannot be reached safely.</p>
 
-        <p>Random allocation works really well. The ESP32 software ensures pickups are spaced evenly around the map and distributed between health, ammo and weapons. See <a class="guide-link" href="#pickup-configuration">Pickup Configuration</a></p>    
+        <p>Random allocation works really well. The ESP32 software ensures pickups are spaced evenly around the map and distributed between health, ammo and weapons.
+         See <a class="guide-link" href="#pickup-configuration">Pickup Configuration.</a></p>    
 
  
     </section>
@@ -271,10 +272,10 @@
     </section>   
     
     <section class="guide-section" id="zone-timelines">
-        <h2 id=zone-timelines>10. Zone Timelines</h2>
+        <h2 id=zone-timelines>8. Zone Timelines</h2>
         <p>The zone timeline is the most important part of a gameplan. It defines when zones appear, when they start to move and how long they last.</p>
         <p>In the <span class="ui-pane-text">GAME OBJECT</span> pane, select <span class="ui-button">Timeline</span> in <span class="ui-pane-text">Zone</span> mode to view the timeline. It is displayed as a Gantt-chart-style diagram, with zones displayed in blue and transitions in yellow.</p>     
-        <p>Time proceeds from left to right. Use the <span class="ui-button">+/-</span> buttons to zoom in/out. Side swipe to pan across the timeline.</p>
+        <p>Time proceeds from left to right. Use the <span class="ui-button">+/-</span> buttons to zoom in/out. Swipe sideways to pan across the timeline.</p>
 
         <p>A well-formed timeline should look like this:</p>
 
